@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hola, soy Julián 👋
 
+Ingeniero de sistemas construyendo cosas fullstack y aprendiendo a trabajar AI-native.
 
-**EdenIsakka/EdenIsakka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```ts
+const julian = {
+  pronouns: ["he", "him"],
+  code: ["TypeScript", "Python", "JavaScript"],
+  tools: ["React", "Redux", "Node.js", "Docker"],
+  system: ["Linux", "CachyOS", "GNOME", "Wayland", "Vicinae"],
+  challenge: "Construir un proyecto fullstack de punta a punta con IA como copiloto",
+} as const;
+```
 
-Here are some ideas to get you started:
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,py,js,react,redux,nodejs,docker,linux&theme=dark" />
+</p>
 
-- 🔭 I’m currently working on Fullstack
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 Contacto: [LinkedIn](https://linkedin.com/in/TU-USUARIO) · [Email](mailto:tu@correo.com)
