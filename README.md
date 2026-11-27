@@ -1,6 +1,6 @@
-# Hola, soy Julián 👋
+# Hola, soy Julian 👋
 
-Ingeniero de sistemas construyendo cosas fullstack y aprendiendo a trabajar AI-native.
+Ingeniero de sistemas FullStack
 
 ```ts
 const julian = {
@@ -8,7 +8,7 @@ const julian = {
   code: ["TypeScript", "Python", "JavaScript"],
   tools: ["React", "Redux", "Node.js", "Docker"],
   system: ["Linux", "CachyOS", "GNOME", "Wayland", "Vicinae"],
-  challenge: "Construir un proyecto fullstack de punta a punta con IA como copiloto",
+  challenge: "Desarrollando un RAG financiero",
 } as const;
 ```
 
