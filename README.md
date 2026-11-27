@@ -16,4 +16,4 @@ const julian = {
   <img src="https://skillicons.dev/icons?i=ts,py,js,react,redux,nodejs,docker,linux&theme=dark" />
 </p>
 
-📫 Contacto: [LinkedIn](https://linkedin.com/in/TU-USUARIO) · [Email](mailto:tu@correo.com)
+📫 Contacto: [LinkedIn](https://www.linkedin.com/in/julianisazagomez/) · [Email](mailto:julianig84@.com)
